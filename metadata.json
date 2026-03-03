@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Virtual Stager AI TVH",
+  "description": "A virtual staging application that adds furniture and decor to empty room images using AI.",
+  "requestFramePermissions": []
+}
